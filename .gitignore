@@ -1,0 +1,19 @@
+target/
+.mvn/
+.idea/
+.vscode/
+*.iml
+*.log
+
+# Frontend artifacts (not used in this backend project)
+node_modules/
+dist/
+build/
+
+# Local env
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
